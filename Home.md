@@ -64,7 +64,9 @@ res:
 
 ```json
 {
-  'metrics' : ['ga:pageviews', 'ga:active_users'],
+  'metrics' : [
+    {'ga:pageviews', 'ga:active_users'}
+  ],
   'start-date': '1monthAgo',
   'end-date': 'today'
 }
