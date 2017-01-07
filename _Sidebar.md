@@ -3,6 +3,6 @@
 - MessageAPI
   * [Webhook](./webhook.md)
   * [Google Translate](./gTranslate.md)
-  * [Queries](queryData.md)
+  * [Queries](./queryData)
   * [Reply](./Replay.md)
 - [Reference](./reference.md)
