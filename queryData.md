@@ -8,6 +8,66 @@
 
 `Rserv`에서 차트를 생성하는 모듈
 
+# Received data
+
+- API.AI 를 통해서 `json` 타입의 데이터를 전달받음 
+- 전달받은 데이터를 파싱해서 Request query 를 만듦
+
+```{json}
+{
+  "id": "170a3fc2-1596-4e0e-adf6-55a68b41991e",
+  "timestamp": "2017-01-03T14:42:13.473Z",
+  "result": {
+    "source": "agent",
+    "resolvedQuery": "Let me know how the page views and new users by pages have changed in the last month.",
+    "action": "request",
+    "actionIncomplete": false,
+    "parameters": {
+      "metrics": ["ga:pageViews", "ga:newUsers"],
+      "dimensions": ["ga:pagePath", "ga:pageTitle"],
+      "start-date": "30daysAgo",
+      "end-date": "today",
+      "max-length": 10
+    },
+    "contexts": [
+      {
+        "name": "request",
+        "parameters": {
+          "metrics.original": ["page views", "new users"],
+          "metrics": ["ga:pageViews", "ga:newUsers"],
+          "dimensions": ["ga:pagePath", "ga:pageTitle"],
+          "dimensions.original": ["by pages"],
+          "dateRange":"30daysAgo",
+          "dateRange.original":"the last month"
+        },
+        "lifespan": 5
+      }
+    ],
+    "metadata": {
+      "intentId": "51ee06e9-9ff5-428b-aafd-733bbd7e9978",
+      "webhookUsed": "false",
+      "intentName": "request"
+    },
+    "fulfillment": {
+      "speech": "Let me know how the page views and new users by pages have changed in the last month",
+      "messages": [
+        {
+          "type": 0,
+          "speech": "Let me know how the page views and new users by pages have changed in the last month"
+        }
+      ]
+    },
+    "score": 1
+  },
+  "status": {
+    "code": 200,
+    "errorType": "success"
+  },
+  "sessionId": "0723d23f-88e0-49f8-adb3-2034a1612f81"
+}
+
+```
+
 
 ### input
 
