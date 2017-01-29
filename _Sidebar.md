@@ -2,7 +2,8 @@
 - [oAuth](./oAuth.md)
 - MessageAPI
   * [Webhook](./webhook.md)
-  * [Google Translate](./gTranslate.md)
-  * [Queries](./queryData.md)
-  * [Reply](./Replay.md)
+  * [basic: actions](./basic.md)
+  * [apiai: getQuery](./apiai.md)
+  * [ga: quertData(Rserv)](./queryData.md)
+  * [reply: send](./Replay.md)
 - [Reference](./reference.md)

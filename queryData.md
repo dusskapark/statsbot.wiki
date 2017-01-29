@@ -1,33 +1,36 @@
+# 개요
+
+쿼리를 GA에 요청해서 데이터 및 Plot 을 콜백하는 모듈 입니다.
+
+# function
+
+## getChart(ID, Query)
+
+`Rserv`에서 차트를 생성하는 모듈
 
 
-# Introduction
+### input
 
-`Core Reporting API`를 활용해서 GA 데이터 쿼리를 조회해서 데이터를 획득합니다.
+* **message.id**
+  - 메시지별 ID 값을 전달합니다.
+  - 해당 값은 이후 파일명으로 사용됩니다. (예: `5572373708751.png`)
+* **Query**
+  - Google analytics 를 조회하는 쿼리를 전달합니다.
+  - `Core Reporting API`를 활용해서 GA 데이터 쿼리를 조회해서 데이터를 획득합니다.
 
 > Reference: https://developers.google.com/analytics/devguides/reporting/core/v3/reference#q_details
 
 
-
-# Request
-
-규격: `analytics.data.ga.get()`
-
-```[javascript]
-
-gapi.analytics('v3').data.ga.get({
-    'auth': jwt,
-    'ids': 'ga:' + profileid,
-    // 인증 파트에서 구현
-
-    'metrics': ['ga:metrics1', 'ga:metrics2', 'ga:metrics3'], //
-    'dimensions': ['ga:dimensions1', 'ga:dimensions2', 'ga:dimensions3'],
-    'start-date': '7daysAgo',
-    'end-date': 'today',
-    'sort': '-ga:metrics1',
-    'max-results': 10,
-    'filters': 'ga:pagePath=~/ch_[-a-z0-9]+[.]html$';
-});
-
+```{json}
+{
+  'metrics': ['ga:metrics1', 'ga:metrics2', 'ga:metrics3'],
+  'dimensions': ['ga:dimensions1', 'ga:dimensions2', 'ga:dimensions3'],
+  'start-date': '7daysAgo',
+  'end-date': 'today',
+  'sort': '-ga:metrics1',
+  'max-results': 10,
+  'filters': 'ga:pagePath=~/ch_[-a-z0-9]+[.]html$';
+}
 ```
 
 
