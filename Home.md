@@ -11,4 +11,4 @@ server->Line bot: post(chart.png)
 Line bot->사용자: response(chart.png)
 ```
 
-![001](https://github.com/ONE-store/inapp-sdk/wiki/assets/001.png)
+![001](https://github.com/dusskapark/statsbot/wiki/assets/001.png)
